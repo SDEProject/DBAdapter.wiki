@@ -2,8 +2,7 @@
 
 **POST** /mydb_adapter_layer/result/
 
-Body request: `{
- 'context': {
+Body request: `{'context': {
               'comune': string,
               'comune.original': string,
               'checkin': string,
@@ -49,8 +48,7 @@ Body request: `{
                           'ordinal': int,
                           'type': string,
                           'intentName': string
-                        },
-  'query': int}`
+                        },'query': int}`
 
 Response:
 
