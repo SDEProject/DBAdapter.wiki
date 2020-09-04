@@ -50,9 +50,7 @@ Body request: `{
                           'type': string,
                           'intentName': string
                         },
-  'query': int
-
-}`
+  'query': int}`
 
 Response:
 
